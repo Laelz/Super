@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+.env
+.env.local
+dist
+build
+coverage
+.turbo
+apps/api/drizzle/_journal.json
+apps/api/.drizzle
+apps/web/.vite
+postgres-data
