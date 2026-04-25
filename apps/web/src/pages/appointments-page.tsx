@@ -1,8 +1,16 @@
 import { EntityPage } from "@/components/entity-page";
 
+type AppointmentRow = {
+  id: string;
+  patientId: string;
+  professionalId: string;
+  status: string;
+  startsAt: string;
+};
+
 export function AppointmentsPage() {
   return (
-    <EntityPage
+    <EntityPage<AppointmentRow>
       title="Agenda de consultas"
       path="/api/v1/appointments"
       defaultValues={{

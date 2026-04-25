@@ -27,7 +27,7 @@ export function LoginPage() {
     );
 
     if (authError) {
-      setError(authError.message);
+      setError(authError.message ?? "Nao foi possivel entrar");
     }
 
     setLoading(false);

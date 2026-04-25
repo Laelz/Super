@@ -1,8 +1,15 @@
 import { EntityPage } from "@/components/entity-page";
 
+type MedicalRecordRow = {
+  id: string;
+  appointmentId: string;
+  patientId: string;
+  professionalId: string;
+};
+
 export function RecordsPage() {
   return (
-    <EntityPage
+    <EntityPage<MedicalRecordRow>
       title="Atendimentos"
       path="/api/v1/medical-records"
       defaultValues={{

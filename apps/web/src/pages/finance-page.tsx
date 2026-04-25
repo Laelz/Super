@@ -1,8 +1,16 @@
 import { EntityPage } from "@/components/entity-page";
 
+type PaymentRow = {
+  id: string;
+  patientId: string;
+  amount: string;
+  status: string;
+  method: string | null;
+};
+
 export function FinancePage() {
   return (
-    <EntityPage
+    <EntityPage<PaymentRow>
       title="Financeiro básico"
       path="/api/v1/payments"
       defaultValues={{

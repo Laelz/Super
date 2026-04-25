@@ -79,6 +79,26 @@ docker compose up --build
 - API: `http://localhost:3000`
 - Healthcheck: `http://localhost:3000/health`
 
+## Dev Container
+
+O projeto agora inclui `/.devcontainer` com:
+
+- Bun pronto para backend e frontend
+- Docker CLI dentro do container para usar `docker compose`
+- `postgresql-client` para inspecionar o banco
+- extensoes VS Code focadas em TypeScript, React, Docker e PostgreSQL
+
+Extensoes instaladas automaticamente no devcontainer:
+
+- `oven.bun-vscode`
+- `dbaeumer.vscode-eslint`
+- `esbenp.prettier-vscode`
+- `ms-azuretools.vscode-docker`
+- `ms-ossdata.vscode-postgresql`
+- `yoavbls.pretty-ts-errors`
+- `usernamehw.errorlens`
+- `eamodio.gitlens`
+
 ## Scripts uteis
 
 ### Backend

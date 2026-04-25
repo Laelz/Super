@@ -7,6 +7,7 @@ import { env } from "@/lib/env";
 export const auth = betterAuth({
   appName: "Clinic SaaS MVP",
   baseURL: env.API_BASE_URL,
+  trustedOrigins: [env.CORS_ORIGIN],
   secret: env.BETTER_AUTH_SECRET,
   database: drizzleAdapter(db, {
     provider: "pg",

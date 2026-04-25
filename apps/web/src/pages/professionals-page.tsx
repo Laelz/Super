@@ -1,8 +1,15 @@
 import { EntityPage } from "@/components/entity-page";
 
+type ProfessionalRow = {
+  id: string;
+  name: string;
+  specialty: string;
+  active: boolean;
+};
+
 export function ProfessionalsPage() {
   return (
-    <EntityPage
+    <EntityPage<ProfessionalRow>
       title="Profissionais"
       path="/api/v1/professionals"
       defaultValues={{

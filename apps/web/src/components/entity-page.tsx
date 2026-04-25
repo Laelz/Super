@@ -3,7 +3,7 @@ import { apiRequest } from "@/lib/api";
 import { useResource } from "@/hooks/use-resource";
 
 type Column<T> = {
-  key: keyof T;
+  key: Extract<keyof T, string>;
   label: string;
 };
 
@@ -168,7 +168,7 @@ export function EntityPage<T extends { id: string }>({
               {data.map((item) => (
                 <tr key={item.id}>
                   {columns.map((column) => (
-                    <td key={String(column.key)}>{String(item[column.key] ?? "-")}</td>
+                    <td key={column.key}>{String(item[column.key] ?? "-")}</td>
                   ))}
                   <td className="table-actions">
                     <button

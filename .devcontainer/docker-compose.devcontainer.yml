@@ -1,0 +1,14 @@
+services:
+  workspace:
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+    container_name: clinic-workspace
+    working_dir: /workspaces/super
+    command: sleep infinity
+    volumes:
+      - .:/workspaces/super
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      postgres:
+        condition: service_started

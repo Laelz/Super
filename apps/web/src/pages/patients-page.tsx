@@ -1,8 +1,15 @@
 import { EntityPage } from "@/components/entity-page";
 
+type PatientRow = {
+  id: string;
+  name: string;
+  email: string | null;
+  phone: string | null;
+};
+
 export function PatientsPage() {
   return (
-    <EntityPage
+    <EntityPage<PatientRow>
       title="Pacientes"
       path="/api/v1/patients"
       defaultValues={{
